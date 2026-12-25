@@ -137,7 +137,6 @@ Pricing by scope — **WeChat is the source of truth**.
 </p>
 
 <p align="center">
-  <b>WeChat 1837620622</b> (传康Kk)<br/>
   Email chuankangkk1@gmail.com · Xianyu / Bilibili: 万能程序员<br/>
   Add WeChat with a note: <code>推送订阅</code> / <code>买源码</code> / <code>API对接</code> / <code>商务合作</code>
 </p>
