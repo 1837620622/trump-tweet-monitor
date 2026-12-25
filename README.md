@@ -91,7 +91,7 @@ The live site is **display-only**. Browsers can use it; bulk scrapers should not
 | IP rate limit | Burst protection (Cache API first, saves free KV writes) |
 | Strike → ban | Repeated bot abuse → temporary IP ban |
 | CORS allowlist | Blocks third-party websites from calling the API |
-| Demo item cap (15) + short cache | Scroll for more → GitHub / WeChat buy CTA |
+| Demo item cap (15) + short cache | Scroll for more → commercial contact CTA |
 | End-of-feed gate | No free infinite scroll of history |
 | Raw RSS proxy | Disabled on public demo |
 | Admin endpoints | Header secret only (no `?secret=` in URL) |
@@ -118,7 +118,7 @@ Faster than “every few minutes” usually needs a **self-hosted poller / paid 
 
 ## Commercial packages
 
-| Package | Deliverable | WeChat note example |
+| Package | Deliverable | Email subject example |
 |:--|:--|:--|
 | WeChat push | Instant alerts on new posts | `推送订阅` |
 | Full source | CF Worker + WS codebase | `买源码` |
@@ -126,19 +126,15 @@ Faster than “every few minutes” usually needs a **self-hosted poller / paid 
 | Custom build | Multi-account · private deploy | `定制开发` |
 | White-label | Reseller / channel | `商务合作` |
 
-Pricing by scope — **WeChat is the source of truth**.
+Pricing depends on scope. Contact by email for a quote.
 
 ---
 
 ## Contact
 
 <p align="center">
-  <img src="assets/wechat-qrcode.png" width="220" alt="WeChat" />
-</p>
-
-<p align="center">
-  Email chuankangkk1@gmail.com · Xianyu / Bilibili: 万能程序员<br/>
-  Add WeChat with a note: <code>推送订阅</code> / <code>买源码</code> / <code>API对接</code> / <code>商务合作</code>
+  <a href="mailto:chuankangkk1@gmail.com">chuankangkk1@gmail.com</a><br/>
+  For commercial inquiries, include your requirements or a relevant subject from the packages above.
 </p>
 
 ---
